@@ -1,1 +1,2 @@
-Welcome to the gattica wiki!
+
+[[Crazy ideas]]
