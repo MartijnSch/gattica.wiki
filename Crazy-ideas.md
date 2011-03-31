@@ -1,9 +1,11 @@
 ** Philosophies **
+
 * Reduce the number of queries to Google
 * Maximize the data we collect in each query
 * Query as fast as possible
 
 ** Crazy ideas **
+
 * So if GA allows us to have up to 10 qps, 4 simultaneous connections per IP .. why not use them all?
 * Somehow keep a count of queries.  Raise warnings if it gets too close to the daily limit.
 * When collecting goal metrics have a method that will get 10 metrics at a time then return the entire collection at once to minimize query but so the programmer doesn't have to stitch all the results back together for persistance purposes.
